@@ -1,0 +1,262 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+nav{
+    background-color: rgb(244, 248, 248);
+    display: flex;
+    padding: 25px;
+    justify-content: space-evenly;
+    font-size: 13px;
+}
+.des{
+    padding: 12px;
+    text-align: center;
+}
+.body2{
+    background-color: rgb(244, 248, 248);
+    display: flex;
+    justify-content: space-around;
+    padding: 12px;
+    align-items: center;
+}
+.store{
+    font-size: 70px;
+    color: brown;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 12px;
+    
+}
+.logo{
+    font-size: 110px;
+}
+.find{
+    color: brown;
+    font-size: 27px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: right;
+}
+.sub{
+    font-size: 15px;
+}
+.photo-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 20px;
+    overflow-x: auto;
+        background-color: rgb(244, 248, 248);
+
+}
+.photo-mac img{
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+.photo-phone img{
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+.product-pad img{
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+.product-watches img{
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+.product-home img{
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+.product-pod img{
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+.product-tag img{
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+.product-acc img{
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+.photo-mac h3{
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+.photo-phone h3{
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+.product-watches h3{
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+.product-home h3{
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+.product-pod h3{
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+.product-acc h3{
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+.product-tag h3{
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+.product-pad h3{
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 500;
+    text-align: center;
+}
+h1{
+    background-color: rgb(244, 248, 248);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+.body3{
+    display: flex;
+    gap: 20px;
+    overflow: auto;
+}
+.phone{
+    min-width: 350px;
+    height: 350px;
+    padding: 30px;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(180deg,#d9a1e8,#f4a1cf);
+}
+.phone p{
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+.phone h1{
+    background: #d9a1e8;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.phone h3{
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.phone img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    position: absolute;
+    bottom: -20px;
+    right: -80px;
+}
+.watch{
+    min-width: 350px;
+    height: 350px;
+    padding: 30px;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(
+    #6f89bd,#4168CF,#3a64b3);
+}
+.watch p{
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+.watch h1{
+    background: #5d80c7;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.watch h3{
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.watch img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    position: absolute;
+    bottom: -20px;
+    right: -80px;
+}
+.macbook{
+    min-width: 350px;
+    height: 350px;
+    padding: 30px;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(
+    #6f89bd,#4168CF,#3a64b3);
+}
+.macbook p{
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+.macbook h1{
+    background: #5d80c7;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.macbook h3{
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.macbook img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    position: absolute;
+    bottom: -20px;
+    right: -80px;
+}
+ 
