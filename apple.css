@@ -1,7 +1,18 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+section{
+    width: 100%;
 }
 nav{
     background-color: rgb(244, 248, 248);
@@ -21,6 +32,10 @@ nav{
     padding: 12px;
     align-items: center;
 }
+.span{
+    justify-content: center;
+    text-align: center;
+}
 .store{
     font-size: 70px;
     color: brown;
@@ -37,8 +52,8 @@ nav{
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     text-align: right;
 }
-.sub{
-    font-size: 15px;
+.sub p{
+    font-size: 14px;
 }
 .photo-container{
     display: flex;
@@ -46,7 +61,7 @@ nav{
     align-items: center;
     gap: 30px;
     padding: 40px 20px;
-    overflow-x: auto;
+    overflow-x: hidden;
         background-color: rgb(244, 248, 248);
 
 }
@@ -56,6 +71,10 @@ nav{
     object-fit: contain;
     display: block;
     margin: auto;
+    transition: 0.3s;
+}
+.photo-mac img:hover{
+    transform: scale(1.2);
 }
 .photo-phone img{
     width: 120px;
@@ -63,6 +82,10 @@ nav{
     object-fit: contain;
     display: block;
     margin: auto;
+    transition: 0.3s;
+}
+.photo-phone img:hover{
+    transform: scale(1.2);
 }
 .product-pad img{
     width: 120px;
@@ -70,6 +93,10 @@ nav{
     object-fit: contain;
     display: block;
     margin: auto;
+    transition: 0.3s;
+}
+.product-pad img:hover{
+    transform: scale(1.2);
 }
 .product-watches img{
     width: 120px;
@@ -77,6 +104,10 @@ nav{
     object-fit: contain;
     display: block;
     margin: auto;
+    transition: 0.3s;
+}
+.product-watches img:hover{
+    transform: scale(1.2);
 }
 .product-home img{
     width: 120px;
@@ -84,6 +115,10 @@ nav{
     object-fit: contain;
     display: block;
     margin: auto;
+    transition: 0.3s;
+}
+.product-home img:hover{
+    transform: scale(1.2);
 }
 .product-pod img{
     width: 120px;
@@ -91,6 +126,10 @@ nav{
     object-fit: contain;
     display: block;
     margin: auto;
+    transition: 0.3s;
+}
+.product-pod img:hover{
+    transform: scale(1.2);
 }
 .product-tag img{
     width: 120px;
@@ -98,6 +137,10 @@ nav{
     object-fit: contain;
     display: block;
     margin: auto;
+    transition: 0.3s;
+}
+.product-tag img:hover{
+    transform: scale(1.2);
 }
 .product-acc img{
     width: 120px;
@@ -161,8 +204,13 @@ h1{
 }
 .body3{
     display: flex;
+    justify-content: center;
+    align-items: center;
     gap: 20px;
-    overflow: auto;
+    width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+
 }
 .phone{
     min-width: 350px;
@@ -172,6 +220,10 @@ h1{
     overflow: hidden;
     position: relative;
     background: linear-gradient(180deg,#d9a1e8,#f4a1cf);
+    transition: 0.3s;
+}
+.phone:hover{
+    transform: scale(1.05);
 }
 .phone p{
     font-size: 14px;
@@ -204,6 +256,10 @@ h1{
     position: relative;
     background: linear-gradient(
     #6f89bd,#4168CF,#3a64b3);
+    transition: 0.3s;
+}
+.watch:hover{
+    transform: scale(1.05);
 }
 .watch p{
     font-size: 14px;
@@ -234,15 +290,14 @@ h1{
     border-radius: 30px;
     overflow: hidden;
     position: relative;
-    background: linear-gradient(
-    #6f89bd,#4168CF,#3a64b3);
+    background: linear-gradient( #B1B5DE,#B1B5DE#6570B3);
 }
 .macbook p{
     font-size: 14px;
     margin-bottom: 12px;
 }
 .macbook h1{
-    background: #5d80c7;
+    background:#B1B5DE;
     font-size: 14px;
     margin-bottom: 10px;
 }
@@ -259,4 +314,159 @@ h1{
     bottom: -20px;
     right: -80px;
 }
- 
+.quick{
+    padding: 80px 8%;
+    background-color: #f5f5f7
+}
+.quick h2{
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #1d1d1f;
+}
+.bar{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.bar a{
+    text-decoration: none;
+    color: #1d1d1f;
+    border: 1px solid #777;
+    border-radius: 30px;
+    padding: 15px 25px;
+    font-size:18px;
+    transition: 0.3s;
+}
+.bar a:hover{
+    background-color: #1d1d1f;
+    color: white;
+}
+.para{
+    padding: 1px 8%;
+    background-color: #f5f5f7;
+}
+.para p{
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #6e6e73;
+    
+}
+.footer{
+    background-color: #f5f5f7;
+    padding: 25px 5%;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.footer-top{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #d2d2d7;
+    font-size: 14px;
+}
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    padding-top: 30px;
+}
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer-column h4{
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 5px;
+}
+.footer-column a{
+    text-decoration: none;
+    color: #666;
+    font-size: 13px;
+}
+.footer-column a:hover{
+    text-decoration: underline;
+    color: #000;
+}
+.footer-column h4:not(:first-child){
+    margin-top: 20px;
+}
+@media(max-width: 786px){
+    .nav{
+        gap: 15px;
+        justify-content: center;
+    }
+    .nav a{
+        font-size: 13px;
+    }
+}
+@media (max-width: 480px){
+    .nav{
+        display: none;
+    }
+}
+@media(max-width: 768px){
+    .body2{
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 15px;
+    }
+    .body2 img{
+        width: 75px;
+    }
+}
+@media(max-width: 768px){
+    .photo-container{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+@media(max-width: 480px){
+    .photo-container{
+        grid-template-columns: repeat(2,1fr);
+        gap: 25px;
+    }
+}
+@media(max-width: 768px){
+    .body3{
+        grid-template-columns: 1fr;
+    }
+    .phone{
+        min-height: 350px;
+    }
+    .watch{
+        min-height: 350px;
+    }
+}
+@media(max-width: 480px){
+    .bar{
+        gap: 10px;
+    }
+    .bar a{
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+}
+@media(max-width: 480px){
+    .para{
+        padding: 20px;
+        font-size: 11px;
+    }
+}
+@media(max-width: 992px){
+    .footer{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+@media(max-width: 600px){
+    .footer{
+        grid-template-columns: repeat(2,minmax(0.1fr));
+        gap: 25px 15px;
+    }
+}
+@media(max-width: 350px){
+    .footer{
+        grid-template-columns: 1fr;
+    }
+}
